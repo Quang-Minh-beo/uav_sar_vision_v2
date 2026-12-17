@@ -1,0 +1,32 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Reports, audits, logs, and AI workflow artifacts
+PROJECT_AUDIT.md
+SOURCE_INVENTORY.md
+SOURCE_INHERITANCE_MAP.md
+SOURCE_DEPENDENCIES.md
+SOURCE_SELECTION_DECISIONS.md
+CHANGELOG.md
+DECISIONS.md
+PROGRESS.md
+TEST_REPORT.md
+_audit/
+logs/
+results/
+
+# Skills & AI agent configurations
+.gemini/
+.claude/
+.cursor/
+.codex/
+.agent/
+*SKILL.md
+
+# Reference duplicate folder (already inherited into src/drl & src/planning)
+Updated_Files_for_DRL/

@@ -1,0 +1,1 @@
+"""Unified Tkinter + Matplotlib GUI."""
